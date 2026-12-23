@@ -13,7 +13,7 @@
     />
     <link rel="icon" href="./icon.svg" />
     <meta name="robots" content="noindex,nofollow"><title>이즈렌 · 영웅전설 IV</title>
-    <script type="module" crossorigin src="./assets/main-B3weHy_O.js"></script>
+    <script type="module" crossorigin src="./assets/main-CiaUYxzw.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/launcher-update-DyHnO26H.js">
     <link rel="stylesheet" crossorigin href="./assets/main--NEjyvcd.css">
   </head>
