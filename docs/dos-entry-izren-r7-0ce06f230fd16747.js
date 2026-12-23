@@ -1,0 +1,3 @@
+// GPL-2.0-only; immutable diagnostic bootstrap.
+self.ed4DiagnosticEngine='izren-r7';
+try{importScripts('./dos-worker-izren-r7-257162d861fa3b7d.js');if(self.ed4CommonWorkerRevision!=='izren-r7-common-1')throw Error('BGM Worker revision mismatch');self.postMessage({name:'ed4-worker-bootstrap',props:{revision:'izren-r7-common-1',common:'dos-worker-izren-r7-257162d861fa3b7d.js',sha256:'257162d861fa3b7dc5746fcb2f3b6b30dc26d57c5d0aa2fd9004003337ad8cdb'}});}catch(e){self.postMessage({name:'ed4-runtime-error',props:{source:'worker-bootstrap',stage:'import-common-worker',message:'Phase9-8K Worker mismatch/load failure: '+String(e.message).slice(0,300)}});self.close();}

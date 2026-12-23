@@ -1,0 +1,5 @@
+Current sources for Izren DOSBox, Worker glue and launcher:
+../../../sources/izren-pages-source.zip (see BUILD.md)
+../../../sources/emulators-0.73.8-phase9-8k-source.zip (base)
+Use the R8.6 build first, followed by the R8.7 host bundler. The R7 path
+is a compatibility identifier. Earlier scripts are historical references.

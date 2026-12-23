@@ -1,0 +1,9 @@
+#slot-status91:not([hidden]){display:block;position:fixed;top:calc(6px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:2147483000;background:#102524f5;color:#f7efdc;border:1px solid #c6ac78;border-radius:10px;padding:.45rem .8rem;max-width:62vw;text-align:center;font-size:.94rem;line-height:1.35;pointer-events:none}
+#advanced-content>:not(#release-options),#ingame-advanced,#play-menu-advanced,#run-diagnostics,.trial-launch,#normal-launch label,#normal-launch .eyebrow,#play-fallback,#trace-status,#settings-form>:not(.dialog-heading,label:has(#edit-name),button[type=submit],#remove-profile),#boot-dialog,#scene-panel,#export-diagnostics,#inspect-profile,#recovery-dialog label:has(#recovery-paths),#recovery-dialog #recovery-paths,#trace-open,.diagnostics,#settings-toggle{display:none!important}
+#release-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+#release-options p,#launcher-update{grid-column:1/-1;line-height:1.6}
+#release-options p{color:#e3d9c8;margin:.6rem 0}
+#release-options button{min-height:44px}
+#normal-launch small{font-size:.9rem}
+#launcher-build{font:inherit}
+#recovery-policy{display:none!important}
